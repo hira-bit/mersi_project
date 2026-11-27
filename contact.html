@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Miherat Abera</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <header>
+        <a href="index.html" class="logo">Miherat<span>.</span></a>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="about.html">About</a>
+            <a href="education.html">Education</a>
+            <a href="skill.html">Skills</a>
+            <a href="project.html">Projects</a>
+            <a href="achivement.html">Achievements</a>
+            <a href="contact.html" class="active">Contact</a>
+        </nav>
+    </header>
+
+    <main>
+        <div class="section-header">
+            <span>GET IN TOUCH</span>
+            <h2>Contact <span>Me</span></h2>
+        </div>
+
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Let's Connect!</h3>
+                <p>Feel free to reach out for project collaborations, teaching/tutoring inquiries, or any questions.</p>
+
+                <div class="info-item">
+                    <i class="bi bi-envelope"></i>
+                    <span>miherat.abera@example.com</span>
+                </div>
+                <div class="info-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <span>Ethiopia</span>
+                </div>
+                <div class="info-item">
+                    <i class="bi bi-github"></i>
+                    <span>github.com/miherat</span>
+                </div>
+
+                
+                <div style="margin-top: 25px;">
+                    <a href="https://t.me/YourBotUsername" target="_blank" rel="noopener noreferrer" class="btn primary" style="display: inline-flex; align-items: center; gap: 10px; font-size: 16px; padding: 14px 28px;">
+                        <i class="bi bi-telegram" style="font-size: 20px;"></i>
+                        <span>Chat on Telegram </span>
+                    </a>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="event.preventDefault(); alert('Thank you! Your message has been sent.');">
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="email" placeholder="Your Email Address" required>
+                <textarea rows="5" placeholder="Write your message here..." required></textarea>
+                <button type="submit" class="btn primary">Send Message</button>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 <strong>Miherat Abera</strong>. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
